@@ -1,0 +1,71 @@
+.header {
+  background-color: rgb(25, 44, 87);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  border-bottom: 1px solid white;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 100;
+}
+
+.right-side {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding-right: 100px;
+}
+
+.contacts {
+  color: white;
+  padding-left: 100px;
+}
+
+.mail-link {
+  color: white;
+  text-decoration: none;
+}
+
+.notification-button,
+.comment-button {
+  background-color: rgb(195, 223, 251);
+  border: none;
+  height: 32px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-right: 20px;
+  transition: background-color 0.5s;
+}
+
+.notification-button:hover,
+.comment-button:hover {
+  background-color: green;
+}
+
+.notification-icon,
+.comment-icon {
+  padding-top: 4px;
+  height: 20px;
+}
+
+
+.hd-logo {
+  border: none;
+  height: 40px;
+  width: 40px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.hd-logo:hover {
+  opacity: 0.4;
+}

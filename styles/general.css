@@ -1,0 +1,370 @@
+body {
+  height: 1000px;
+  background-color: rgb(134, 198, 254);
+}
+
+.heading-one {
+  background-color: rgb(229, 182, 241);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 50px;
+  height: 120px;
+}
+
+.heading-one-left {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 90px;
+  margin-left: 20px;
+  cursor: pointer;
+  border-radius: 45px;
+}
+
+.logo:hover {
+  opacity: 0.8;
+}
+
+.hdfurniture-name {
+  font-weight: bold;
+  font-size: 50px;
+  margin-left: 80px;
+  cursor: pointer;
+  color: rgb(25, 44, 87);
+}
+
+.hdfurniture-name:hover {
+  color: rgb(224, 13, 13);
+  opacity: 0.5;
+}
+
+.heading-one-right {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.linking {
+  padding: 10px;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: color 0.15s;
+}
+
+
+.linking:hover {
+  background-color: white;
+  color: rgb(222, 14, 14);
+  cursor: pointer;
+}
+
+.offer-linking {
+  padding: 10px;
+  text-decoration: none;
+  font-size: 18px;
+  color: green;
+}
+
+.offer-linking:hover {
+  background-color: rgb(131, 244, 32);
+  color: rgb(241, 91, 91);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.heading-two {
+  margin-top: 20px;
+  margin-left: 40px;
+  margin-right: 48px;
+  border-radius: 4px;
+  background-color: white;
+  padding: 10px;
+}
+
+.waving {
+  display: flex;
+}
+
+
+.hi-there {
+  color: rgb(25, 44, 87);
+  font-weight: bold;
+  font-size: 40px;
+  margin: 10px;
+}
+
+.hand {
+  height: 60px;
+}
+
+.product-div {
+  border: 1px solid lightgray;
+  margin-right: 30px;
+  border-radius: 12px;
+  background-color: goldenrod;
+}
+
+.products-overview {
+  color: rgb(25, 44, 87);
+  font-size: 18px;
+  padding-left: 10px;
+}
+
+.search-product-area {
+  background-color: rgba(250, 242, 242, 0.877);
+  padding-bottom: 5px;
+}
+
+.search-buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 12px;
+}
+
+.all-button {
+  font-size: 15px;
+  padding: 10px 14px;
+  border: 1px solid lightgray;
+  border-radius: 4px;
+  color: rgb(126, 124, 124);
+  margin-left: 4px;
+}
+
+.all-button:hover,
+.sec-button:hover,
+.sort-button:hover,
+.card-button:hover {
+  background-color: rgb(205, 196, 84);
+  cursor: pointer;
+}
+
+.sec-button,
+.sort-button,
+.card-button {
+  background-color: rgb(249, 249, 246);
+  font-size: 15px;
+  padding: 10px 14px;
+  border: 1px solid lightgray;
+  border-radius: 4px;
+  width: 200px;
+  margin-left: 20px;
+}
+
+.grids {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  row-gap: 20px;
+  column-gap: 10px;
+  padding: 12px;
+}
+
+.grid-one {
+  height: 250px;
+  border: 1px solid lightgray;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid-one:hover {
+  border-style: groove;
+  border-color: rgb(246, 255, 0);
+  border-width: 2px;
+}
+
+.product-name-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(14, 235, 194);
+  width: 98%;
+  border-radius: 4px;
+}
+
+.tvstand {
+  height: 180px;
+  width: 340px;
+  border-radius: 8px;
+}
+
+.tvstand:hover {
+  opacity: 0.8;
+}
+
+.product-link {
+  text-decoration: none;
+  font-size: 20px;
+  color: rgb(247, 13, 13);
+}
+
+.product-link:hover {
+  color: rgb(79, 79, 198);
+  text-decoration: underline;
+}
+
+.abouts {
+  background-color: rgb(249, 247, 247);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 20px;
+  position: relative;
+  border-top: 4px solid rgb(203, 174, 45);
+}
+
+.about-portal {
+  width: 250px;
+  line-height: 40px;
+}
+
+.statement {
+  margin-top: 0;
+}
+
+.info {
+  color: rgb(25, 44, 87);
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.info-div {
+  color: rgb(25, 44, 87);
+}
+
+.lanes {
+  color: rgb(59, 62, 70);
+  text-decoration: none;
+}
+
+.lanes:hover {
+  color: rgb(22, 51, 238);
+  text-decoration: underline;
+}
+
+.our-contacts {
+  width: 250px;
+}
+
+.follow-us {
+  display: flex;
+}
+
+.x-button {
+  background-color: rgb(131, 218, 240);
+  height: 38px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  padding: 30px;
+  border-radius: 4px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.g-button {
+  background-color: rgb(243, 28, 28);
+  height: 38px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  margin-right: 10px;
+  padding: 30px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.in-button {
+  background-color: rgb(202, 10, 10);
+  height: 38px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  margin-right: 10px;
+  padding: 30px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.f-button {
+  background-color: rgb(6, 154, 199);
+  height: 38px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  margin-right: 10px;
+  padding: 30px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+.follow-us-logo {
+  color: white;
+  font-weight: bolder;
+  font-size: 25px;
+}
+
+.x-button:hover,
+.g-button:hover,
+.in-button:hover,
+.f-button:hover {
+  background-color: green;
+}
+
+.follow-links {
+  text-decoration: none;
+}
+
+.down-div-four {
+  display: flex;
+  flex-direction: row;
+  width: 250px;
+  padding-right: 70px;
+}
+
+.copyright {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 2px solid rgb(203, 174, 45);
+}
+
+.disabled {
+  position: fixed;
+  bottom: 50px;
+  right: 0;
+  z-index: 100;
+  height: 80px;
+}
+
+.wheel {
+  border-radius: 50px;
+  width: 48px;
+}
+
+.wheel:hover {
+  width: 50px;
+  border-color: green;
+  border-style: dotted;
+  cursor: pointer;
+  opacity: 0.8;
+}
